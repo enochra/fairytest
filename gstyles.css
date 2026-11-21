@@ -1,0 +1,74 @@
+<style>
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+     font-family: "Times New Roman", Times, serif;
+     margin: 0;
+     max-width: 1200px;
+     margin-left: auto;
+     margin-right: auto;
+  }
+
+  header {
+     background-color: #0e0a2e;
+     text-align: center;
+     padding: 2px;
+     font-size: 25px;
+     color: white;
+     border: 5px outset;
+  }
+
+  section {
+     display: flex
+  }
+
+  nav {
+     border: 6px double;
+     width: 20%;
+     background: #fff;
+     padding: 20px;
+  }
+
+  nav ul {
+     list-style-type: square;
+     padding: 0;
+  }
+
+  article {
+     padding: 20px;
+     width: 80%;
+     background-color: #f1f1f1;
+  }
+
+  footer {
+     background-color: #924fdc;
+     padding: 10px;
+     text-align: center;
+     color: white;
+     border: 5px outset;
+  }
+
+  .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 16px;
+      margin: 20px 0;
+  }
+
+  .gallery img {
+      width: 100%;
+      height: 350px;
+      object-fit: cover;
+      border-radius: 2px;
+      border: 2px solid;
+      display: block;
+      transition: transform 0.2s ease;
+  }
+
+  .gallery img:hover {
+      transform: scale(1.03);
+  }
+
+</style>
