@@ -5,6 +5,7 @@
       <meta name="viewport" content="width=device-width, initial-scale=1.0">
       <title>Fairy Good Gallery</title>
       <link rel="stylesheet" href="gstyles.css">
+      <script src="lightbox.js" defer></script>
    </head>
    <body>
       <header>
@@ -27,6 +28,11 @@
                  <img src="./img/gallery5.JPG" alt="Spood 5">
                  <img src="./img/gallery6.JPG" alt="Spood 6">
              </div>
+             <dialog id="lightbox">
+                 <button id="prev-btn" aria-label="Previous image">&#10094;</button>
+                 <img id="lightbox-img" src="" alt="Enalrged view">
+                 <button id="next-btn" aria-label="Next image">&#10095;</button>
+             </dialog>
          </article>
       </section>
       <footer>
