@@ -1,63 +1,111 @@
-<style>
-  * {
+* {
     box-sizing: border-box;
-  }
+}
 
-  body {
-     font-family: "Times New Roman", Times, serif;
-     margin: 0;
-     max-width: 1200px;
-     margin-left: auto;
-     margin-right: auto;
-  }
+body {
+    font-family: "Times New Roman", Times, serif;
+    margin: 0 auto;
+    max-width: 1200px;
+}
 
-  header {
-     background-color: #0e0a2e;
-     text-align: center;
-     padding: 2px;
-     font-size: 25px;
-     color: white;
-     border: 5px outset;
-  }
+header {
+    background-color: #0e0a2e;
+    text-align: center;
+    padding: 2px;
+    font-size: 25px;
+    color: white;
+    border: 5px outset;
+}
 
-  section {
-     display: flex
-  }
+header h1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    font-size: clamp(22px, 4.5vw, 50px);
+}
 
-  nav {
-     border: 6px double;
-     width: 20%;
-     background: #fff;
-     padding: 20px;
-  }
+header img {
+    width: clamp(24px, 5vw, 60px);
+    height: auto;
+}
 
-  nav ul {
-     list-style-type: square;
-     padding: 0;
-  }
+section {
+    display: flex
+}
 
-  article {
-     padding: 20px;
-     width: 80%;
-     background-color: #f1f1f1;
-  }
+nav {
+    border: 6px double;
+    flex: 0 0 20%;
+    background: #fff;
+    padding: 20px;
+}
 
-  article img {
-      max-height: 450px;
-      max-width: 100%;
-      width: auto;
-      height: auto;
-      display: block;
-      margin: 1.5rem auto;
-      border: 6px double;
-  }
+nav ul {
+    list-style-type: square;
+    padding left: 16px;
+}
 
-  footer {
-     background-color: #924fdc;
-     padding: 10px;
-     text-align: center;
-     color: white;
-     border: 5px outset;
-  }
+nav li {
+    margin-bottom: 8px;
+}
 
-</style>
+article {
+    flex: 1;
+    padding: 20px;
+    min-width: 0;
+    background-color: #f1f1f1;
+}
+
+article > img {
+    max-height: 450px;
+    max-width: 100%;
+    width: auto;
+    height: auto;
+    display: block;
+    margin: 1.5rem auto;
+    border: 6px double;
+}
+
+footer {
+    background-color: #924fdc;
+    padding: 10px;
+    text-align: center;
+    color: white;
+    border: 5px outset;
+}
+
+/* Mobile Layout */
+
+@media (max-width: 700px) {
+    section {
+        flex-direction: column;
+    }
+
+    nav {
+        flex: auto;
+        padding: 12px;
+    }
+
+    nav ul {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px 20px;
+        list-style-type: none;
+        padding: 0;
+        margin: 0;
+    }
+
+    nav li {
+        margin: 0;
+    }
+
+    article {
+        padding: 15px;
+    }
+
+    header h1 {
+        gap: 6px;
+    }
+}
