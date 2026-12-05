@@ -1,0 +1,49 @@
+.featured {
+    text-align: center;
+}
+
+.featured img {
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: 350px;
+    border: 6px double;
+}
+
+.featured button {
+    font-family: inherit;
+    font-size: 1rem;
+    cursor: pointer;
+    padding: 6px 12px;
+}
+
+.updates dt {
+    font-weight: bold;
+}
+
+.updates dd {
+    margin: 6px 0 16px 20px;
+}
+
+.coming-soon ul {
+    list-style-type: square;
+}
+
+.thanks {
+    text-align: center;
+    font-style: italic;
+}
+
+article hr {
+    margin: 24px 0;
+}
+
+@media (max-width: 700px) {
+    .featured img {
+        max-height: 280px;
+    }
+
+    .updates dd {
+        margin-left: 12px;
+    }
+}

@@ -4,8 +4,10 @@
       <meta charset="UTF-8">
       <meta name="viewport" content="width=device-width, initial-scale=1.0">
       <title>Fairy Good Beading</title>
+      <script src="homepage.js" defer></script>
       <link rel="icon" type="image/png" href="./img/nspood.png">
       <link rel="stylesheet" href="styles.css">
+      <link rel="stylesheet" href="hstyles.css">
    </head>
    <body>
       <header>
@@ -25,8 +27,60 @@
          </nav>
          <article>
             <h2>Welcome to Fairy Good Beading!</h2>
-            <p>Thanks for stopping by! Exciting things are coming soon... in the meantime, please check out <a href="https://fairygoodbeading.etsy.com">my Etsy page</a> for all your various bead needs!</p>
-            <img src="./img/gallery4.JPG" alt="Earrings and Necklaces">
+            <p>Welcome to our little corner of the internet! Here you'll find handmade beaded spiders, suncatchers, and other little glass and crystal treasures.</p>
+            <p>Take a look around and make yourself at home!</p>
+
+            <hr>
+
+            <div class="featured">
+                <h2>✧ Featured Creation ✧</h2>
+
+                <img id="featured-img" alt="Featured Creation" hidden>
+                <h3 id="featured-name"></h3>
+                <p id="featured-description"></p>
+
+                <button id="featured-next" hidden>
+                    Show me another!
+                </button>
+
+                <p><a href="gallery.html">Visit the gallery</a></p>
+            </div>
+
+            <hr>
+
+            <div class="updates">
+                <h2>What's New?</h2>
+
+                <dl>
+                    <dt>December 4, 2026</dt>
+                    <dd>
+                        Our gallery has been updated with names and descriptions for our artwork!
+                    </dd>
+
+                    <dt>November 28, 2026</dt>
+                    <dd>
+                        The website is now more mobile friendly! We hope this makes for a better viewing experience for everyone. :)
+                    </dd>
+                </dl>
+            </div>
+
+            <hr>
+
+            <div class="coming-soon">
+                <h2>Coming Soon...</h2>
+
+                <ul>
+                    <li>More handmade creations in the gallery</li>
+                    <li>An interactive guestbook and visitor wall<li>
+                    <li>A few little surprises!<li>
+                </ul>
+            </div>
+
+            <hr>
+
+            <p class="thanks">
+                Thank you for stopping by! ♡
+            </p>
          </article>
       </section>
       <footer>
