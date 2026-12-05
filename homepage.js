@@ -2,7 +2,7 @@ let creations = [];
 let current = -1;
 
 const image = document.getElementById("featured-img");
-const name = document.getElementById("featured-name");
+const featuredName = document.getElementById("featured-name");
 const description = document.getElementById("featured-description");
 const next = document.getElementById("featured-next");
 
@@ -57,11 +57,11 @@ function showCreation() {
     const creation = creations[current];
 
     image.src = creation.image;
-    image.alt = creation.name;
+    image.alt = creation.featuredName;
     name.textContent = creation.name;
     description.textContent = creation.description;
 
-    image.hideen = false;
+    image.hidden = false;
     next.hidden = creations.length < 2;
 }
 
