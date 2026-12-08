@@ -1,0 +1,154 @@
+.wall-title,
+.wall-intro,
+.wall-thanks {
+    text-align: center;
+}
+
+.wall-thanks {
+    font-style: italic;
+}
+
+.wall {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr));
+    align-items: start;
+    gap: 24px;
+    padding: 30px;
+    background-color: #c4a783;
+    border: 8px ridge #927451;
+    margin: 25px 0;
+}
+
+.note {
+    position: relative;
+    min-width: 0;
+    min-height: 160px;
+    padding: 24px 15px 15px;
+    color: #252525;
+    border: 1px solid #00000015;
+    box-shadow: 3px 4px 5px #00000030;
+    overflow-wrap: anywhere;
+}
+
+.note:nth-child(3n + 1) {
+    transform: rotate(-2deg);
+}
+
+.note:nth-child(3n + 2) {
+    tranform: rotate(2deg);
+}
+
+.note p {
+    margin: 10px 0 20px;
+    white-space: pre-wrap;
+}
+
+.signature {
+    text-align: right;
+    font-style: italic;
+    font-size: 0.85rem;
+}
+
+.pin {
+    position: absolute;
+    top: 7px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: #924fdc;
+    box-shadow: 1px 2px 2px #00000050;
+}
+
+.yellow {
+    background-color: #f5e6a8;
+}
+
+.lavender {
+    background-color: #e4c9ef;
+}
+
+.pink {
+    background-color: #f3cbd4;
+}
+
+.green {
+    background-color: #dbe8bc;
+}
+
+.blue {
+    background-color: #cbdff3;
+}
+
+#guestbook-form {
+    max-width: 600px;
+}
+
+#guestbook-form > label {
+    display: block;
+    margin: 15px 0 6px;
+    font-weight: bold;
+}
+
+#guestbook-form input[type="text"],
+#guestbook-form textarea {
+    display: block;
+    width: 100%;
+    padding: 8px;
+    font-family: inherit;
+    font-size: 1rem;
+    border: 2px inset;
+}
+
+#guestbook-form textarea {
+    resize: vertical;
+}
+
+#char-count {
+    display: block;
+    text-align: right;
+    margin-top: 5px;
+}
+
+.color-picker {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 12px;
+    margin: 20px 0;
+    border: 3px double;
+}
+
+.color-picker label {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 6px;
+    border: 1px solid #999;
+    cursor: pointer;
+}
+
+#guestbook-form button {
+    font-family: inherit;
+    font-size: 1rem;
+    padding: 8px 16px;
+    cursor: pointer;
+}
+
+article hr {
+    margin: 24px 0;
+}
+
+@media (max-width: 700px) {
+    .wall {
+        padding: 18px;
+        gap: 16px;
+        border-width: 6px;
+    }
+
+    .note {
+        min-height: 120px;
+        transform: none !important;
+    }
+}
