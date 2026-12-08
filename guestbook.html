@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+   <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Fairy Good Beading - The Fairy Wall</title>
+      <script src="guestbook.js" defer></script>
+      <link rel="icon" type="image/png" href="./img/nspood.png">
+      <link rel="stylesheet" href="styles.css">
+      <link rel="stylesheet" href="wstyles.css">
+   </head>
+   <body>
+      <header>
+         <h1>
+             <img src="./img/nspood.png" /> 
+             <span>Fairy Good Beading</span>
+             <img src="./img/nspood.png" />
+         </h1>
+      </header>
+      <section>
+         <nav>
+            <ul>
+               <li><a href="index.html">Home</a></li>
+               <li><a href="gallery.html">Gallery</a></li>
+               <li><a href="https://fairygoodbeading.etsy.com">My Etsy Shop</a></li>
+            </ul>
+         </nav>
+         <article>
+             <h2 class="wall-title">✧ The Fairy Wall ✧</h2>
+
+             <p class="wall-intro">
+                Leave a little note to let us know you stopped by!
+                We'd love to hear from you. ♡
+             </p>
+
+             <div id="wall" class="wall">
+
+                 <div class="note lavender">
+                     <span class="pin"></span>
+                     <p>Welcome to our little corner of the internet!</p>
+                     <div class="signature">- Fairy Good Beading</div>
+                 </div>
+
+                 <div class="note yellow">
+                     <span class="pin></span>
+                     <p>Leaving a little fairy dust here!</p>
+                     <div class="signature">- Anonymous</div>
+                 </div>
+
+                 <div class="note pink">
+                     <span class="pin"></span>
+                     <p>I love the little spiders!</p>
+                     <div class="signature">- A friendly visitor</div>
+                 </div>
+             </div>
+
+             <hr>
+
+             <h2>Leave a Note</h2>
+
+             <form id="guestbook-form">
+
+                 <label for="nickname">Name or nickname:</label>
+                 <input type="text" id="nickname"
+                        name="nickname" maxlength="30"
+                        placeholder="Anonymous">
+
+                 <label for="message">Your message:</label>
+                 <textarea id="message" name="message"
+                           maxlength="250" rows="5"
+                           required></textarea>
+
+                 <small id="char-count>0 / 250 characters</small>
+
+                 <fieldset class="color-picker">
+                     <legend>Choose your paper color:</legend>
+
+                     <label class="yellow">
+                         <input type="radio" name="color"
+                                value="yellow" checked>
+                         Yellow
+                     </label>
+         </article>
+      </section>
+      <footer>
+         <p>Thank you, and come back soon!</p>
+      </footer>
+   </body>
+</html>
